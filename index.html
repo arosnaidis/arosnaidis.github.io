@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nail Couture - Reserva tu cita</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #fffafc;
+      color: #333;
+    }
+    header {
+      background-color: #ff69b4;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    section {
+      padding: 2rem;
+      text-align: center;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+    .service {
+      background: #ffe4ec;
+      padding: 1rem;
+      border-radius: 10px;
+      width: 200px;
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      background-color: #25D366;
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      margin-top: 1.5rem;
+    }
+    .payment {
+      margin-top: 2rem;
+    }
+    footer {
+      background-color: #ff69b4;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nail Couture</h1>
+    <p>Tu estilo, tus uñas, tu momento</p>
+    <a class="whatsapp-btn" href="https://wa.me/52XXXXXXXXXX?text=Hola%20quiero%20reservar%20una%20cita">
+      Reserva tu cita por WhatsApp
+    </a>
+  </header>
+
+  <section>
+    <h2>Servicios</h2>
+    <div class="services">
+      <div class="service">Uñas Acrílicas</div>
+      <div class="service">Uñas Postizas</div>
+      <div class="service">Manicure Completo</div>
+      <div class="service">Uñas Sencillas</div>
+      <div class="service">Uñas con Diseños</div>
+    </div>
+  </section>
+
+  <section class="payment">
+    <h2>Pagos en línea</h2>
+    <p>Paga de forma segura con tarjeta o PayPal:</p>
+    <!-- Botón de ejemplo con PayPal -->
+    <form action="https://www.paypal.com/donate" method="post" target="_blank">
+      <!-- Reemplaza con tu ID de negocio PayPal -->
+      <input type="hidden" name="business" value="TU_CORREO_PAYPAL">
+      <input type="hidden" name="currency_code" value="MXN">
+      <input type="submit" value="Pagar ahora" style="padding:1rem 2rem; background:#0070ba; color:white; border:none; border-radius:10px; font-size:1rem;">
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Nail Couture | Diseños únicos para ti</p>
+  </footer>
+
+</body>
+</html>
